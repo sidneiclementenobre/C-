@@ -1,0 +1,93 @@
+
+Nome: Marco Aurelio
+CPF: 22953586989
+Data de nascimento: 20/6/1970
+Telefone: 912344256
+CEP: 04231240
+Rua: Direita
+Número: 100
+Bairro: Centro
+Cidade: Sao Paulo
+Estado: SP
+Email: Marco@mail.com
+Data do diagnostico: 15 05 2020
+Comorbidade: SIM
+Quais comorbidade(s)? Diabetes
+
+
+Nome: Pedro Paulo
+CPF: 22233344455
+Data de nascimento: 10/2/1980
+Telefone: 922224455
+CEP: 011112233
+Rua: Esquerda
+Número: 200
+Bairro: Vila Maria
+Cidade: Rio de Janeiro
+Estado: RJ
+Email: Pedro@mail.com
+Data do diagnostico: 20 08 2020
+Comorbidade: NÃO
+Quais comorbidade(s)? Nenhum
+
+Nome: Lucas Silva
+CPF: 11133366644
+Data de nascimento: 8/2/1988
+Telefone: 933337777
+CEP: 022225555
+Rua: Linda
+Número: 21
+Bairro: Bonito
+Cidade: Porto Alegre
+Estado: RS
+Email: Lucas@mail.com
+Data do diagnostico: 18 08 2020
+Comorbidade: SIM
+Quais comorbidade(s)? Diabetes
+
+
+Nome: Andre Lima
+CPF: 11122233344455
+Data de nascimento: 11/9/1930
+Telefone: 922237766
+CEP: 09876222
+Rua: Pimenta
+Número: 33
+Bairro: Alegre
+Cidade: Aruja
+Estado: SP
+Email: Andre@mail.com
+Data do diagnostico: 26 07 2020
+Comorbidade: NÃO
+Quais comorbidade(s)? Nenhum
+
+Nome: Marco Aurelio
+CPF: 229 535 869 89
+Data de nascimento: 20/6/1970
+Telefone: 91234-4256
+CEP: 04231-240
+Rua: Direita
+Número: 100
+Bairro: Centro
+Cidade: SÆo Paulo
+Estado: SP
+Email: Marco@mail.com
+Data do diagnostico: 15 05 2020
+Comorbidade: NÃO
+Quais comorbidade(s)? Nenhum
+
+Nome: Carla Rodrigues
+CPF: 338 646 978 92
+Data de nascimento: 12/3/1930
+Telefone: 92345-5367
+CEP: 05342-350
+Rua: Esquerda
+Número: 200
+Bairro: Centro
+Cidade: Aruja
+Estado: SP
+Email: Carla@mail.com
+Data do diagnostico: 23 06 2020
+Comorbidade: SIM
+Quais comorbidade(s)? Diabetes
+
